@@ -16,3 +16,6 @@
 [submodule "gemini-codex"]
 	path = gemini-codex
 	url = https://github.com/le-dawg/gemini-codex.git
+[submodule "0x-fossify-repo"]
+	path = 0x-fossify-repo
+	url = https://github.com/le-dawg/0x-fossify-repo.git
