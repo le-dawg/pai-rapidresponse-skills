@@ -90,6 +90,8 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 6. **(Optional) Kickstart a repo session in Claude Code**
    Slash-commands are supported; many users run `/init` to generate a `CLAUDE.md` and bootstrap context before working.
 
+To include the linked repositories, clone with `git clone --recurse-submodules` or run `git submodule update --init --recursive` after cloning. The Update Submodules workflow checks the default branch of each top-level submodule every Monday at 03:17 UTC and can also be run manually.
+
 ## Skills
 
 ### Skills with MCP
@@ -138,6 +140,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 ### Data & Analysis
 
 - [CSV Data Summarizer](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSV files and generates comprehensive insights with visualizations without requiring user prompts. *By [@coffeefuelbump](https://github.com/coffeefuelbump)*
+- [edward-tufte-charts](./edward-tufte-charts/) - Designs, critiques, and verifies SVG charts using Edward Tufte's visualization principles.
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security. *By [@sanjay3290](https://github.com/sanjay3290)*
 - [root-cause-tracing](https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing) - Use when errors occur deep in execution and you need to trace back to find the original trigger.
 

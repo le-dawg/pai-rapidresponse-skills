@@ -19,3 +19,6 @@
 [submodule "0x-fossify-repo"]
 	path = 0x-fossify-repo
 	url = https://github.com/le-dawg/0x-fossify-repo.git
+[submodule "edward-tufte-charts"]
+	path = edward-tufte-charts
+	url = https://github.com/le-dawg/edward-tufte-charts.git
